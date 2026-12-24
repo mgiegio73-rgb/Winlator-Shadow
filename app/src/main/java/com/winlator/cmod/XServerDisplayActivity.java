@@ -1390,6 +1390,7 @@ public class XServerDisplayActivity extends AppCompatActivity {
 
         if (exiting.get()) return;
         com.winlator.cmod.steam.SteamLaunch.apply(this, shortcut, envVars);
+        ShadowEngineHooks.applyPreLaunchPatches(this, imageFs, envVars);
         guestProgramLauncherComponent.setEnvVars(envVars);
         guestProgramLauncherComponent.setTerminationCallback((status) -> runOnUiThread(this::exit));
 
@@ -3981,6 +3982,13 @@ public class XServerDisplayActivity extends AppCompatActivity {
 
     public void setScreenEffectProfile(String screenEffectProfile) {
         this.screenEffectProfile = screenEffectProfile;
+    }
+
+
+    @Override
+    public void onTrimMemory(int level) {
+        super.onTrimMemory(level);
+        ShadowEngineHooks.handleTrimMemory(level, this::exit);
     }
 
 }
