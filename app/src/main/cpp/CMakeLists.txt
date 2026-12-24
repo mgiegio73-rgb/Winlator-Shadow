@@ -316,3 +316,12 @@ add_library(steam_optional SHARED steam_optional.c)
 target_link_options(steam_optional PRIVATE "-Wl,--no-as-needed")
 target_link_libraries(steam_optional ludashisteam)
 add_dependencies(steam_optional ludashisteam_rust_build)
+add_library(shadow_vk_shim SHARED
+        winlator/shadow_vk_shim.c
+)
+target_compile_options(shadow_vk_shim PRIVATE -Wall -Wextra -O2)
+target_link_libraries(shadow_vk_shim
+        log
+        dl
+)
+
