@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE resources [
-    <!ENTITY TERMUX_PACKAGE_NAME "com.winlator">
+    <!ENTITY TERMUX_PACKAGE_NAME "com.shadow.winlator">
     <!ENTITY TERMUX_X11_APP_NAME "Winlator:X11">
     ]>
 <resources>
-    <string name="app_name">Winlator</string>
+    <string name="app_name">Winlator Shadow</string>
     <string name="run">Run</string>
     <string name="edit">Edit</string>
     <string name="remove">Remove</string>
@@ -208,14 +208,14 @@
     <string name="box64_env_var_help__dynarec_x87double">Use of Float/Double for x87 emulation</string>
     <string name="box64_env_var_help__dynarec_bigblock"><![CDATA[
         Dynarec building BigBlock<br /><br />
-        <b>0</b> : Don\'t try to build block as big as possible<br />
+        <b>0</b> : Don't try to build block as big as possible<br />
         <b>1</b> : Build Dynarec block as big as possible<br />
         <b>2</b> : Build Dynarec block bigger (continue when block overlaps, but only for blocks in elf memory)<br />
         <b>3</b> : Build Dynarec block bigger (continue when block overlaps, for all types of memory)
     ]]></string>
     <string name="box64_env_var_help__dynarec_strongmem"><![CDATA[
         Simulation of Strong Memory model<br /><br />
-        <b>0</b> : Don\'t try anything special<br />
+        <b>0</b> : Don't try anything special<br />
         <b>1</b> : Enable some Memory Barrier when writing to memory (on some MOV opcode)<br />
         <b>2</b> : All 1 plus a Memory Barrier on every write to memory using MOV<br />
         <b>3</b> : All 2 plus Memory Barrier when reading from memory and on some SSE/SSE2 opcodes
@@ -256,8 +256,7 @@
         AVX and AVX2 implemented, along with BMI1, BMI2, ADX, FMA, F16C and RDANDR extension!<br /><br />
         <b>0</b> : Disable AVX extension<br />
         <b>1</b> : enable AVX, BMI1, F16C and VAES extension.<br />
-        <b>2</b> : All 1 plus enable AVX2, BMI2, FMA, ADX,VPCLMULQDQ and RDRAND.<br />\
-    ]]></string>
+        <b>2</b> : All 1 plus enable AVX2, BMI2, FMA, ADX,VPCLMULQDQ and RDRAND.<br />    ]]></string>
     <string name="box64_env_var_help__maxcpu">Maximum number of CPUs presented to programs by Box64</string>
     <string name="box64_env_var_help__unityplayer">Detect UnityPlayer.dll and apply strongmem settings</string>
     <string name="box64_env_var_help__mmap32">Force every memory allocation in 32bit address spaces</string>
@@ -340,7 +339,7 @@
     <string name="file_cannot_be_recognied">File cannot be recognized.</string>
     <string name="profile_not_found_in_content">Profile not found in content.</string>
     <string name="profile_cannot_be_recognized">Profile cannot be recognized</string>
-    <string name="content_already_exist">The content you\'re trying to install already exists.</string>
+    <string name="content_already_exist">The content you're trying to install already exists.</string>
     <string name="content_info">Content Info</string>
     <string name="version_code">Version Code</string>
     <string name="description">Description</string>
@@ -358,7 +357,7 @@
     <string name="take_effect_next_startup">This option will take effect at the next startup.</string>
     <string name="imagefs">Imagefs</string>
     <string name="reinstall_imagefs">Reinstall Imagefs</string>
-    <string name="do_you_want_to_reinstall_imagefs">Do you want to reinstall imagefs? This operation will restore system files, your containers won\'t be changed.</string>
+    <string name="do_you_want_to_reinstall_imagefs">Do you want to reinstall imagefs? This operation will restore system files, your containers won't be changed.</string>
     <string name="unable_to_remove_content_since_container_using">Unable to remove this content, because a container is currently using this Wine.</string>
     <string name="get_more_contents_form_github">You can access https://github.com/longjunyu2/winlator/releases to get more contents.</string>
     <string name="setup_failed">Setup failed</string>
@@ -439,7 +438,7 @@
     <string name="lc_all" translatable="false">LC_ALL</string>
     <string name="toggle_orientation">Toggle Orientation</string>
     <string name="help_file_provider"><![CDATA[
-        <i><b>File Provider</b></i> allows access to Winlator\'s internal data through android file manager.<br/><br/>
+        <i><b>File Provider</b></i> allows access to Winlator's internal data through android file manager.<br/><br/>
     ]]></string>
     <string name="proton_options">Proton options</string>
     <string name="reconfigure">Reconfigure</string>
@@ -515,15 +514,21 @@
 
 
     <string name="not_connected">Not connected</string>
-    <string name="preferences_button_text">   PREFERENCES   </string>
-    <string name="help_button_text">   HELP   </string>
-    <string name="exit_button_text">   EXIT   </string>
-    <string name="extra_keys_config_desc">Here you can set value of extra-keys variable like in Termux app (read <a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">this</a>) and more \n
-E.g. <b>META</b> for <i>META key</i>, \n
-<b>KEYBOARD</b> for <i>soft keyboard toggling key</i>, \n
-<b>PREFERENCES</b> for <i>preferences opening key</i>, \n
-<b>MOUSE_HELPER</b> for <i>mouse helper toggling key</i>, \n
-<b>STYLUS_HELPER</b> for <i>stylus click override overlay toggling key</i>, \n
+    <string name="preferences_button_text">   PREFERENCES   </string>
+    <string name="help_button_text">   HELP   </string>
+    <string name="exit_button_text">   EXIT   </string>
+    <string name="extra_keys_config_desc">Here you can set value of extra-keys variable like in Termux app (read <a href="http://wiki.termux.com/wiki/Touch_Keyboard#Extra_Keys_Row">this</a>) and more 
+
+E.g. <b>META</b> for <i>META key</i>, 
+
+<b>KEYBOARD</b> for <i>soft keyboard toggling key</i>, 
+
+<b>PREFERENCES</b> for <i>preferences opening key</i>, 
+
+<b>MOUSE_HELPER</b> for <i>mouse helper toggling key</i>, 
+
+<b>STYLUS_HELPER</b> for <i>stylus click override overlay toggling key</i>, 
+
 <b>EXIT</b> for <i>application exit key</i>.</string>
     <string name="notification_content_text">Pull down to show options</string>
     <string name="notification_open_preferences">Preferences</string>
